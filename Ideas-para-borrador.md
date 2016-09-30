@@ -1,5 +1,5 @@
 
-- El Salvador depende totalmente de los países vecinos para la salida a Internet. Según Telegeography, somos de los porquísimos países con salida al mar que no tiene landing de cable submarino Entre ellos: Corea del Norte y Guinea Bissau ¿Qué consecuencias tiene esto y cómo podemos cambiarlo?
+- El Salvador depende totalmente de los países vecinos para la salida a Internet. Según Telegeography, somos de los porquísimos países con salida al mar que no tiene landing de cable submarino Entre ellos: Corea del Norte, Guinea Bissau y Sahara Occidental ¿Qué consecuencias tiene esto y cómo podemos cambiarlo?
 
 - En El Salvador las conexiones a Internet locales entre proveedor y proveedor no se rutean localmente, casi siempre van a dar la vuelta a Estados Unidos. ¿Qué ventajas y desventajas tendría recomendar la creación de un Internet Exchange Local, así cmo hizo Nicaragua?
 
